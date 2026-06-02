@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+couchbase
+bcrypt
+fastapi-clerk-auth
+pymongo[svr]
+python-jose
